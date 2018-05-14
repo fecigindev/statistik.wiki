@@ -1,0 +1,3 @@
+Ada beberapa teknik korelasi yang berbeda. Modul Statistik opsional Sistem Survei mencakup jenis yang paling umum, yang disebut Pearson atau korelasi product-moment. Modul ini juga mencakup variasi pada jenis yang disebut korelasi parsial ini. Yang terakhir ini berguna ketika Anda ingin melihat hubungan antara dua variabel saat menghapus efek dari satu atau dua variabel lainnya.
+
+Seperti semua teknik statistik, korelasi hanya sesuai untuk jenis data tertentu. Korelasi bekerja untuk data yang dapat dikuantifikasikan di mana angka-angka itu bermakna, biasanya jumlah tertentu. Ini tidak dapat digunakan untuk data kategori murni, seperti jenis kelamin, merek yang dibeli, atau warna favorit.
