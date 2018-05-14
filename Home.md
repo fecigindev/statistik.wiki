@@ -1,0 +1,6 @@
+Welcome to the statistik wiki!
+
+Korelasi
+Korelasi adalah teknik statistik yang dapat menunjukkan apakah dan seberapa kuat pasangan variabel terkait. Misalnya, tinggi dan berat badan terkait; orang yang lebih tinggi cenderung lebih berat daripada orang yang lebih pendek. Hubungannya tidak sempurna. Orang dengan berat badan yang sama bervariasi, dan Anda dapat dengan mudah memikirkan dua orang yang Anda tahu di mana yang lebih pendek lebih berat daripada yang lebih tinggi. Meskipun demikian, berat rata-rata orang 5'5 '' kurang dari berat rata-rata orang 5'6 '', dan berat rata-rata mereka kurang dari orang 5'7 '', dll. Korelasi dapat memberitahu Anda betapa banyak variasi dalam bobot manusia terkait dengan tinggi badan mereka.
+
+Meskipun korelasi ini cukup jelas, data Anda mungkin mengandung korelasi yang tidak terduga. Anda mungkin juga mencurigai ada korelasi, tetapi tidak tahu mana yang paling kuat. Analisis korelasi cerdas dapat mengarah pada pemahaman yang lebih besar tentang data Anda.
